@@ -58,7 +58,7 @@ Aktuell gibt es für einen Release eine **Checkliste im Wiki**. Sie ist sehr un�
 
 ### Ungefährer Zeithorizont
 
-*offen*
+Bis Ende Lehre (Ende Juli) sollte das Projekt mit der ersten Version fertig sein.
 
 ## 5. Pflichtenheft / Funktionalität abklären
 
